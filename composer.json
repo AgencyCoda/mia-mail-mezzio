@@ -13,8 +13,7 @@
         "agencycoda/mia-core-mezzio": "dev-php84",
         "agencycoda/mia-eloquent-mezzio": "dev-php84",
         "agencycoda/mia-auth-mezzio": "dev-php84",
-        "sendgrid/sendgrid": "~7",
-        "laminas/laminas-mail": "^2.14"
+        "sendgrid/sendgrid": "~7"
     },
     "autoload": {
         "psr-4": {
